@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elderly Health Care &amp; Ethics MCQ Practice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Elderly Health Care &amp; Ethics MCQ Practice</h1>
+  </header>
+  <main>
+    <div class="controls">
+      <label>Module <select id="module"></select></label>
+      <label>Question <input id="jump" type="number" min="1"></label>
+    </div>
+    <div class="status"><span id="position"></span><span id="score"></span></div>
+    <progress id="progress"></progress>
+
+    <section aria-labelledby="question">
+      <p id="topic"></p>
+      <img id="urdu" alt="Urdu question with options A to D, shown as an image" hidden>
+      <h2 id="question" tabindex="-1"></h2>
+      <div id="options"></div>
+      <p id="feedback" role="status"></p>
+      <dl id="explanation" hidden>
+        <dt>Correct answer</dt><dd id="answer"></dd>
+        <dt class="more">Core principle</dt><dd class="more" id="principle"></dd>
+        <dt class="more">Why this option is correct</dt><dd class="more" id="why"></dd>
+        <dt class="more">Key exam takeaway</dt><dd class="more" id="takeaway"></dd>
+        <dt id="refLabel">Reference</dt><dd id="refBox"><img id="ref" alt="Scripture reference in Urdu"></dd>
+      </dl>
+      <p id="pending" hidden>An explanation has not been written for this question yet.</p>
+    </section>
+
+    <nav>
+      <button id="prev">Previous</button>
+      <button id="reset">Reset module</button>
+      <button id="next">Next</button>
+    </nav>
+    <footer>Study aid only. Follow your local protocols and scope of practice.</footer>
+  </main>
+  <script src="questions.js"></script>
+  <script src="explanations.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
